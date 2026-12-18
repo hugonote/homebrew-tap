@@ -1,6 +1,6 @@
 cask "mcpelauncher-swift" do
-  version "0.2.0"
-  sha256 "442b92286d94ea1568696a265ce5d05d632e852fcf598a58a38fae0fc9f85bba"
+  version "0.3.0"
+  sha256 "357637c497e1d5222c50bfd7e77c7957b1bc6f1086a87e55af2c1518515f4685"
 
   url "https://github.com/hugonote/mcpelauncher-swift/releases/download/v#{version}/Minecraft.Bedrock.Launcher-#{version}.dmg"
   name "Minecraft Bedrock Launcher"
